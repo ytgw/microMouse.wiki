@@ -1,6 +1,6 @@
-Welcome to the microMouse wiki!
+# Welcome to the microMouse wiki!
 
-# GitHub利用に必要なこと(このリポジトリの場合)
+## GitHub利用に必要なこと(このリポジトリの場合)
 1. GitHubの登録([参考情報](https://techacademy.jp/magazine/6235))
 2. アカウント名を管理者(ytgw)に連絡
 3. 管理者が編集権限を付与
@@ -19,8 +19,30 @@ WEBブラウザからの編集方法は
 
 GUIクライアントによってはGitも自動でインストールされる．
 
+## 状態確認方法と状態遷移
+### 状態確認方法
+LED0 点灯 : 初期状態(電源ON直後かつ壁情報なし)
+
+LED1 点灯 : 探索走行状態(壁情報なしでの走行)
+
+LED2 点灯 : 最速走行状態(壁情報ありでの走行)
+
+LED3 点灯 : ゴール状態
+
+### 状態遷移
+switch0 押し込み : 全状態時で初期状態へ移行(壁情報のリセットと停止処理の実施)
+
+switch1 押し込み : 初期状態時は探索走行状態へ移行，ゴール状態時は最速走行状態へ移行
+
+switch2 押し込み : 状態遷移なし
+
+
+## その他参考情報
+* [Raspberry Pi Mouse V2 マニュアル](http://resources.rt-net.jp/products/RPiM/raspberryPiMouseManual_2016_06_15.pdf)
+
+<br><br><br><br>
 ***
-以下はminoru-github/01_MicroMouse2016のコピー(2017年5月27日時点)
+### 以下はminoru-github/01_MicroMouse2016のコピー(2017年5月27日時点)
 ***
 
 Welcome to the 01_MicroMouse2016 wiki!
