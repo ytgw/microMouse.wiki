@@ -18,7 +18,13 @@ LED3しか点灯しない．
 
 ## 状態遷移について
 ### 状態変数一覧
-+ mode = [0/1 0/1 0/1] in R^3 vector
++ mode : {0,1}^3 vector
+
+  mode(0) == 1 -> 走行モードを探索に
+
+  mode(1) == 1 -> 走行モードを最短に
+
+  mode(2) == 1 -> 状態ステータスを開始に
 + runningmode:走行モード = (0:探索 or 1:最短)
 + runstatus:状態ステータス = (0:停止 or 1:開始 or 2:走行中)
 + flgMoving:車輪回転中フラグ = (0:停止 or 1:回転中)
@@ -96,7 +102,7 @@ while(状態ステータスが走行中の場合)
 
         if action実施中の場合
 
-            action継続中
+            action継続命令
 
         else action実施中でない場合(action終了)
 
